@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "HabitTrack: daily habit check-in" },
+    { "name": "EntryAbility_desc", "value": "Habit home" },
+    { "name": "EntryAbility_label", "value": "HabitTrack" },
+    { "name": "location_reason", "value": "Used to record your location when checking in" }
+  ]
+}
