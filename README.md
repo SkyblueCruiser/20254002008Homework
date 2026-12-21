@@ -110,7 +110,7 @@ set DEVECO_SDK_HOME=D:\Huawei\DevEco Studio\sdk
 
 ## 五、Git 提交记录
 
-**远程仓库**：<https://github.com/SkyblueCruiser/->
+**远程仓库**：<https://github.com/SkyblueCruiser/20254002008Homework>
 
 仓库按功能分层逐步提交，共 7 次提交：
 
@@ -125,7 +125,7 @@ set DEVECO_SDK_HOME=D:\Huawei\DevEco Studio\sdk
 推送命令：
 
 ```bash
-git remote add origin https://github.com/SkyblueCruiser/-.git
+git remote add origin https://github.com/SkyblueCruiser/20254002008Homework.git
 git push -u origin main
 ```
 
