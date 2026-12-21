@@ -110,7 +110,9 @@ set DEVECO_SDK_HOME=D:\Huawei\DevEco Studio\sdk
 
 ## 五、Git 提交记录
 
-仓库按功能分层逐步提交，共 6 次提交：
+**远程仓库**：<https://github.com/SkyblueCruiser/->
+
+仓库按功能分层逐步提交，共 7 次提交：
 
 1. `chore` 初始化工程骨架与构建配置
 2. `feat` 数据模型与关系型数据库访问层
@@ -118,6 +120,14 @@ set DEVECO_SDK_HOME=D:\Huawei\DevEco Studio\sdk
 4. `feat` 打卡首页、新建习惯页与习惯详情页
 5. `feat` 数据统计页、我的页面与统计展示组件
 6. `docs` 添加 README 与界面截图
+7. `docs` 补充远程仓库链接
+
+推送命令：
+
+```bash
+git remote add origin https://github.com/SkyblueCruiser/-.git
+git push -u origin main
+```
 
 ## 六、已知说明
 
